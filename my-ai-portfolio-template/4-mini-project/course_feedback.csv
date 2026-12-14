@@ -1,0 +1,121 @@
+response_id,course,faculty_rating,content_rating,comment
+R001,Molecular Biology,1,3,The course needs more practical demonstrations.
+R002,Genetic Engineering,5,4,The faculty was supportive and approachable.
+R003,Molecular Biology,4,1,Some explanations were unclear and the pace was too fast.
+R004,Bioinformatics,3,4,The faculty was supportive and approachable.
+R005,Bioinformatics,5,4,"I enjoyed the sessions, although a little more revision would help."
+R006,Bioinformatics,4,3,The course was useful and the explanations were mostly clear.
+R007,Genetic Engineering,4,3,"Good teaching overall, with a few topics needing more examples."
+R008,Bioinformatics,5,3,The course was useful and the explanations were mostly clear.
+R009,Biochemistry,2,5,The faculty was supportive and approachable.
+R010,Cell Biology,5,4,The faculty was supportive and approachable.
+R011,Molecular Biology,5,4,The faculty was supportive and approachable.
+R012,Cell Biology,5,4,The content was well planned and relevant.
+R013,Bioprocess Engineering,3,2,The course needs more practical demonstrations.
+R014,Cell Biology,5,5,"The lectures were clear and engaging, with useful examples."
+R015,Biochemistry,3,4,The content was well planned and relevant.
+R016,Genetic Engineering,4,3,The content was well planned and relevant.
+R017,Molecular Biology,4,3,"Good teaching overall, with a few topics needing more examples."
+R018,Genetic Engineering,4,3,The faculty was supportive and approachable.
+R019,Bioinformatics,4,5,The course was useful and the explanations were mostly clear.
+R020,Bioinformatics,5,5,The practical examples helped me understand the subject.
+R021,Cell Biology,2,5,The faculty was supportive and approachable.
+R022,Microbiology,3,4,"I enjoyed the sessions, although a little more revision would help."
+R023,Genetic Engineering,3,3,More interaction during lectures would be helpful.
+R024,Cancer Biology,3,4,The faculty was supportive and approachable.
+R025,Biochemistry,4,5,"Good teaching overall, with a few topics needing more examples."
+R026,Cancer Biology,4,5,The course was useful and the explanations were mostly clear.
+R027,Genetic Engineering,4,5,"I enjoyed the sessions, although a little more revision would help."
+R028,Bioprocess Engineering,2,4,"The subject was useful, but the materials could be improved."
+R029,Cancer Biology,3,4,The course was useful and the explanations were mostly clear.
+R030,Molecular Biology,4,4,The content was well planned and relevant.
+R031,Microbiology,2,4,"The subject was useful, but the materials could be improved."
+R032,Introduction to Biotechnology,5,5,The faculty explained difficult concepts in a simple way.
+R033,Cancer Biology,5,4,The course was useful and the explanations were mostly clear.
+R034,Cell Biology,5,4,"Good teaching overall, with a few topics needing more examples."
+R035,Genetic Engineering,4,3,The faculty was supportive and approachable.
+R036,Introduction to Biotechnology,4,4,The course was useful and the explanations were mostly clear.
+R037,Microbiology,5,5,The faculty explained difficult concepts in a simple way.
+R038,Bioinformatics,2,5,The course was useful and the explanations were mostly clear.
+R039,Molecular Biology,5,5,Very informative content and interactive sessions.
+R040,Genetic Engineering,3,4,The faculty was supportive and approachable.
+R041,Genetic Engineering,3,5,"I enjoyed the sessions, although a little more revision would help."
+R042,Bioinformatics,5,5,Excellent course structure and well-organized teaching.
+R043,Cell Biology,4,4,The content was well planned and relevant.
+R044,Immunology,5,4,"Good teaching overall, with a few topics needing more examples."
+R045,Bioinformatics,2,1,The sessions could be more interactive.
+R046,Bioinformatics,4,1,Some explanations were unclear and the pace was too fast.
+R047,Bioinformatics,2,1,The learning materials were limited and difficult to follow.
+R048,Molecular Biology,4,3,"I enjoyed the sessions, although a little more revision would help."
+R049,Bioinformatics,4,4,The faculty was supportive and approachable.
+R050,Bioprocess Engineering,4,5,"I enjoyed the sessions, although a little more revision would help."
+R051,Bioinformatics,2,4,"The pace was reasonable, though some sessions felt rushed."
+R052,Biochemistry,4,5,The course was useful and the explanations were mostly clear.
+R053,Molecular Biology,2,4,"The course was average, but some topics were difficult to follow."
+R054,Bioinformatics,3,4,"Good teaching overall, with a few topics needing more examples."
+R055,Biochemistry,3,4,The course was useful and the explanations were mostly clear.
+R056,Immunology,5,5,"The lectures were clear and engaging, with useful examples."
+R057,Introduction to Biotechnology,4,4,The course was useful and the explanations were mostly clear.
+R058,Molecular Biology,5,5,Excellent course structure and well-organized teaching.
+R059,Biochemistry,4,3,"I enjoyed the sessions, although a little more revision would help."
+R060,Introduction to Biotechnology,3,1,Several topics needed better explanations.
+R061,Cell Biology,5,5,The faculty explained difficult concepts in a simple way.
+R062,Biochemistry,4,5,The faculty was supportive and approachable.
+R063,Immunology,3,3,"The course was average, but some topics were difficult to follow."
+R064,Bioprocess Engineering,5,2,The content was well planned and relevant.
+R065,Introduction to Biotechnology,2,4,More interaction during lectures would be helpful.
+R066,Genetic Engineering,2,4,More practical examples would make the content easier to understand.
+R067,Molecular Biology,4,4,"Good teaching overall, with a few topics needing more examples."
+R068,Biochemistry,2,5,"Good teaching overall, with a few topics needing more examples."
+R069,Bioprocess Engineering,4,4,"I enjoyed the sessions, although a little more revision would help."
+R070,Bioprocess Engineering,4,3,The content was well planned and relevant.
+R071,Bioinformatics,4,3,The content was well planned and relevant.
+R072,Biochemistry,3,4,"I enjoyed the sessions, although a little more revision would help."
+R073,Microbiology,5,5,"The lectures were clear and engaging, with useful examples."
+R074,Immunology,4,4,The course was useful and the explanations were mostly clear.
+R075,Molecular Biology,4,4,"Good teaching overall, with a few topics needing more examples."
+R076,Microbiology,5,5,The faculty explained difficult concepts in a simple way.
+R077,Cell Biology,3,5,The content was well planned and relevant.
+R078,Bioprocess Engineering,5,5,Very informative content and interactive sessions.
+R079,Introduction to Biotechnology,4,4,The course was useful and the explanations were mostly clear.
+R080,Genetic Engineering,3,5,The faculty was supportive and approachable.
+R081,Genetic Engineering,3,4,The content was well planned and relevant.
+R082,Bioinformatics,4,5,The faculty was supportive and approachable.
+R083,Immunology,3,5,The course was useful and the explanations were mostly clear.
+R084,Molecular Biology,4,5,The course was useful and the explanations were mostly clear.
+R085,Introduction to Biotechnology,4,2,"The pace was reasonable, though some sessions felt rushed."
+R086,Genetic Engineering,5,4,"I enjoyed the sessions, although a little more revision would help."
+R087,Cancer Biology,1,2,The course needs more practical demonstrations.
+R088,Cancer Biology,1,3,The sessions could be more interactive.
+R089,Genetic Engineering,4,1,The learning materials were limited and difficult to follow.
+R090,Introduction to Biotechnology,5,3,"Good teaching overall, with a few topics needing more examples."
+R091,Molecular Biology,4,4,"I enjoyed the sessions, although a little more revision would help."
+R092,Bioprocess Engineering,5,5,Excellent course structure and well-organized teaching.
+R093,Genetic Engineering,5,5,The practical examples helped me understand the subject.
+R094,Introduction to Biotechnology,3,5,"I enjoyed the sessions, although a little more revision would help."
+R095,Bioinformatics,3,5,The course was useful and the explanations were mostly clear.
+R096,Biochemistry,5,5,Excellent course structure and well-organized teaching.
+R097,Bioinformatics,5,4,The content was well planned and relevant.
+R098,Bioinformatics,3,4,"I enjoyed the sessions, although a little more revision would help."
+R099,Microbiology,3,2,The learning materials were limited and difficult to follow.
+R100,Microbiology,4,4,The faculty was supportive and approachable.
+R101,Microbiology,5,2,The content was well planned and relevant.
+R102,Genetic Engineering,4,5,The course was useful and the explanations were mostly clear.
+R103,Molecular Biology,4,3,The content was well planned and relevant.
+R104,Biochemistry,4,4,"I enjoyed the sessions, although a little more revision would help."
+R105,Bioprocess Engineering,3,1,Several topics needed better explanations.
+R106,Introduction to Biotechnology,4,5,"Good teaching overall, with a few topics needing more examples."
+R107,Microbiology,4,5,The content was well planned and relevant.
+R108,Bioprocess Engineering,3,5,The content was well planned and relevant.
+R109,Cancer Biology,3,4,"I enjoyed the sessions, although a little more revision would help."
+R110,Cell Biology,4,3,"I enjoyed the sessions, although a little more revision would help."
+R111,Genetic Engineering,4,3,The faculty was supportive and approachable.
+R112,Introduction to Biotechnology,3,3,More interaction during lectures would be helpful.
+R113,Bioprocess Engineering,4,4,"I enjoyed the sessions, although a little more revision would help."
+R114,Bioinformatics,4,5,"Good teaching overall, with a few topics needing more examples."
+R115,Molecular Biology,3,4,The faculty was supportive and approachable.
+R116,Microbiology,2,5,"Good teaching overall, with a few topics needing more examples."
+R117,Cell Biology,3,3,"The course was average, but some topics were difficult to follow."
+R118,Introduction to Biotechnology,3,4,The course was useful and the explanations were mostly clear.
+R119,Immunology,4,4,"Good teaching overall, with a few topics needing more examples."
+R120,Biochemistry,4,3,The course was useful and the explanations were mostly clear.
