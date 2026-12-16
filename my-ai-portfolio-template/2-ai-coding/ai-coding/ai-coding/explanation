@@ -1,0 +1,34 @@
+# AI Coding – Bug Identification and Resolution
+
+## 1. Project Overview
+A simple Python Student Marks Calculator was developed to calculate the total and average marks of a student.
+
+## 2. Bug Identified
+The original program stored student marks as strings instead of numerical values.
+
+When the program attempted to add the marks, Python performed string concatenation instead of numerical addition. The division operation subsequently generated a TypeError.
+
+## 3. Role of AI
+I used an AI assistant to analyse the Python code, identify the error, understand its cause, and suggest an appropriate correction.
+
+**Prompt used:**
+
+"Analyse this Python student marks calculator code. Identify the bug, explain why the error occurs, and provide a corrected version with proper numerical calculations."
+
+## 4. Solution Implemented
+The string values were converted into integers using Python's `int()` function.
+
+The built-in `sum()` function was used to calculate the total, and the average was calculated by dividing the total by the number of marks.
+
+## 5. Testing and Results
+
+**Input:** 80, 75, 90
+
+**Expected output:**
+- Total Marks: 245
+- Average Marks: 81.67
+
+The corrected program successfully calculates the total and average marks.
+
+## 6. Learning Outcome
+Through this activity, I learned how to identify a TypeError, understand Python data types, convert strings into integers, and use AI assistance for debugging and problem-solving.
