@@ -1,34 +1,33 @@
 # AI Coding – Bug Identification and Resolution
 
-## 1. Project Overview
-A simple Python Student Marks Calculator was developed to calculate the total and average marks of a student.
+## Project
+Generative AI Foundation – GPT-2 Text Generation
+
+## 1. Original Code
+The original Google Colab notebook contained the following command:
+
+`?pipeline`
 
 ## 2. Bug Identified
-The original program stored student marks as strings instead of numerical values.
+The `?pipeline` command is a Jupyter Notebook-specific help feature. It is not valid standard Python syntax and cannot be directly executed in a normal Python script.
 
-When the program attempted to add the marks, Python performed string concatenation instead of numerical addition. The division operation subsequently generated a TypeError.
-
-## 3. Role of AI
-I used an AI assistant to analyse the Python code, identify the error, understand its cause, and suggest an appropriate correction.
+## 3. AI-Assisted Debugging
+I used an AI assistant to analyse the code and identify the compatibility issue.
 
 **Prompt used:**
 
-"Analyse this Python student marks calculator code. Identify the bug, explain why the error occurs, and provide a corrected version with proper numerical calculations."
+"Analyse my Hugging Face Transformers text-generation code. Identify syntax or compatibility errors and provide a corrected version suitable for execution as a Python script."
 
-## 4. Solution Implemented
-The string values were converted into integers using Python's `int()` function.
+## 4. Solution
+I replaced the notebook-specific `?pipeline` command with Python's built-in `help(pipeline)` function.
 
-The built-in `sum()` function was used to calculate the total, and the average was calculated by dividing the total by the number of marks.
+I also added a text-generation example using the GPT-2 model to test the pipeline.
 
-## 5. Testing and Results
-
-**Input:** 80, 75, 90
-
-**Expected output:**
-- Total Marks: 245
-- Average Marks: 81.67
-
-The corrected program successfully calculates the total and average marks.
+## 5. Expected Result
+- Python displays the greeting.
+- Pipeline documentation can be accessed using `help()`.
+- The GPT-2 model loads successfully.
+- The model generates text based on the given prompt.
 
 ## 6. Learning Outcome
-Through this activity, I learned how to identify a TypeError, understand Python data types, convert strings into integers, and use AI assistance for debugging and problem-solving.
+I learned the difference between Jupyter Notebook commands and standard Python syntax. I also gained experience using AI assistance to identify code compatibility issues and improve a Hugging Face Transformers text-generation program.
