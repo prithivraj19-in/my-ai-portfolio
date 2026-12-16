@@ -1,14 +1,24 @@
 
-# Student Marks Calculator
-# Corrected code using numeric conversion
+# GenAI Foundation - Corrected Code
 
-marks = ["80", "75", "90"]
+print("Hello")
 
-# Convert string values into integers
-numeric_marks = [int(mark) for mark in marks]
+from transformers import pipeline
 
-total = sum(numeric_marks)
-average = total / len(numeric_marks)
+# Display pipeline documentation
+help(pipeline)
 
-print("Total Marks:", total)
-print("Average Marks:", average)
+# Create a text-generation pipeline
+gen = pipeline(
+    "text-generation",
+    model="gpt2"
+)
+
+# Generate sample text
+result = gen(
+    "Artificial Intelligence is",
+    max_length=50,
+    num_return_sequences=1
+)
+
+print(result[0]["generated_text"])
