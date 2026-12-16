@@ -1,11 +1,12 @@
 
-# Student Marks Calculator
-# Original code containing a bug
+# GenAI Foundation
 
-marks = ["80", "75", "90"]
+print("hello")
 
-total = marks[0] + marks[1] + marks[2]
-average = total / len(marks)
+from transformers import pipeline
 
-print("Total Marks:", total)
-print("Average Marks:", average)
+?pipeline
+
+gen = pipeline("text-generation",
+               model="gpt2")
+
